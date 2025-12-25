@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto;
+    transition: background 0.3s;
+}
+
+/* ================= DARK THEME ================= */
+body.dark {
+    background: #000;
+}
+
+body.dark .calculator {
+    background: #000;
+}
+
+body.dark #display {
+    background: #000;
+    color: #fff;
+    caret-color: #fff;
+}
+
+body.dark .number {
+    background: #333;
+    color: #fff;
+}
+
+body.dark .operator,
+body.dark .equal {
+    background: #ff9f0a;
+    color: #fff;
+}
+
+body.dark .function {
+    background: #a5a5a5;
+    color: #000;
+}
+
+body.dark .theme-toggle {
+    background: #444;
+    color: #fff;
+}
+
+/* ================= LIGHT THEME ================= */
+body.light {
+    background: #f2f2f2;
+}
+
+body.light .calculator {
+    background: #fff;
+}
+
+body.light #display {
+    background: #fff;
+    color: #000;
+    caret-color: #000;
+}
+
+body.light .number {
+    background: #e0e0e0;
+    color: #000;
+}
+
+body.light .operator,
+body.light .equal {
+    background: #ff9500;
+    color: #fff;
+}
+
+body.light .function {
+    background: #d6d6d6;
+    color: #000;
+}
+
+body.light .theme-toggle {
+    background: #ccc;
+    color: #000;
+}
+
+/* ================= COMMON STYLES ================= */
+.calculator {
+    width: 330px;
+    padding: 25px 20px;
+    border-radius: 40px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+}
+
+#display {
+    width: 100%;
+    height: 80px;
+    border: none;
+    font-size: 52px;
+    text-align: right;
+    padding-right: 15px;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.btn {
+    height: 68px;
+    border-radius: 50%;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    transition: transform 0.05s ease, filter 0.1s ease;
+}
+
+.zero {
+    grid-column: span 2;
+    border-radius: 40px;
+    text-align: left;
+    padding-left: 28px;
+}
+
+.theme-toggle {
+    font-size: 18px;
+}
+
+.btn:active {
+    transform: scale(0.94);
+    filter: brightness(1.15);
+}

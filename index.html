@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+<div class="calculator">
+    <input type="text" id="display" autofocus spellcheck="false">
+
+    <div class="buttons">
+        <button class="btn function" onclick="clearDisplay()">C</button>
+        <button class="btn function" onclick="deleteAtCursor()">DEL</button>
+        <button class="btn operator" onclick="insertValue('/')">÷</button>
+        <button class="btn operator" onclick="insertValue('*')">×</button>
+
+        <button class="btn number" onclick="insertValue('7')">7</button>
+        <button class="btn number" onclick="insertValue('8')">8</button>
+        <button class="btn number" onclick="insertValue('9')">9</button>
+        <button class="btn operator" onclick="insertValue('-')">−</button>
+
+        <button class="btn number" onclick="insertValue('4')">4</button>
+        <button class="btn number" onclick="insertValue('5')">5</button>
+        <button class="btn number" onclick="insertValue('6')">6</button>
+        <button class="btn operator" onclick="insertValue('+')">+</button>
+
+        <button class="btn number" onclick="insertValue('1')">1</button>
+        <button class="btn number" onclick="insertValue('2')">2</button>
+        <button class="btn number" onclick="insertValue('3')">3</button>
+        <button class="btn operator equal" onclick="calculate()">=</button>
+
+        <button class="btn number zero" onclick="insertValue('0')">0</button>
+        <button class="btn number" onclick="insertValue('.')">.</button>
+
+        <!-- 🌗 THEME TOGGLE BUTTON (BETWEEN . AND =) -->
+        <button class="btn theme-toggle" onclick="toggleTheme()">☀︎ / 🌙</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
